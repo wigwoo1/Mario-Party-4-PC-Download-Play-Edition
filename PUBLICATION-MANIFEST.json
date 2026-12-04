@@ -2,7 +2,7 @@
   "version": 1,
   "repository": "https://github.com/wigwoo1/Mario-Party-4-PC-Download-Play-Edition",
   "buildId": "3851289043d82c5832a29fceb8b2aec89be9cccb7cf69a6b397928bf5b9b6319",
-  "sourceSnapshotSha256": "7df9b19791c8826a1aa4fdca78cb71cc8db998e0170fd10af275b20356717397",
+  "sourceSnapshotSha256": "2fb762ec779fa7466ee553d3fd263645715bb24f96cc07b57ab486841447ac44",
   "upstream": {
     "url": "https://github.com/mariopartyrd/partyboard.git",
     "baseCommit": "f38304ebd13b09a15a80db7d7d015bf3fc387c5d"
@@ -12046,7 +12046,7 @@
     {
       "path": "STATUS.md",
       "bytes": 3267,
-      "sha256": "3d3df8588fa46c9e90a4d7d479b7305b64829b1350b5d51053ca55004d6e4d46"
+      "sha256": "2b5c22abde736a5fb3aa676825c3133d19afd4e992db07ba8f0493a43fd2a6f1"
     },
     {
       "path": "tools/__init__.py",
